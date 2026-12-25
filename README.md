@@ -39,11 +39,6 @@ Unlike conventional discrete-return LiDARs that compress each laser shot into on
   [[arXiv]](https://arxiv.org/abs/2604.00371) [[Code]](https://github.com/Keio-CSG/PULSAR-Net) [[Project]](https://keio-csg.github.io/PULSAR_Net_project_page/)  
   Recovers authentic 3D point clouds under high-frequency laser jamming by exploiting intermediate full-waveform representations and simultaneous multi-laser patterns with an axial spatial-temporal attention U-Net.
 
-- **MirrorDrift: Actuated Mirror-Based Attacks on LiDAR SLAM** *(IROS 2026)*  
-  Rokuto Nagata, Kenji Koide, Kazuma Ikeda, Ozora Sako, Shion Horie, Kentaro Yoshioka  
-  [[arXiv]](https://arxiv.org/abs/2603.11364)  
-  Demonstrates injection-free physical attacks on LiDAR SLAM using an actuated planar mirror to synthesize multi-path ghost reflections that induce systematic localization drift.
-
 - **Lidar Waveforms are Worth 40x128x33 Words** *(ICCV 2025)*  
   Dominik Scheuble, Hanno Holzhüter, Steven Peters, Mario Bijelic, Felix Heide  
   [[Paper]](https://openaccess.thecvf.com/content/ICCV2025/papers/Scheuble_Lidar_Waveforms_are_Worth_40x128x33_Words_ICCV_2025_paper.pdf) [[Code]](https://github.com/princeton-computational-imaging/NeuralLidarDSP) [[Project]](https://light.princeton.edu/publication/lidar-transformers/)  
@@ -376,7 +371,7 @@ Unlike conventional discrete-return LiDARs that compress each laser shot into on
 
 ## Active Research Groups
 
-- **[Keio Computing and Sensing Group (Yoshioka Lab)](https://keio-csg.github.io/)** & **[Isogawa Lab](https://isogawa.ics.keio.ac.jp/)** *(Keio University / [SecLab](https://seclab.jp/))* — Full-waveform LiDAR datasets, real-time FWL transformers, ghost removal, and LiDAR physical security (`Ghost-FWL`, `FWL-ToPM`, `PULSAR-Net`, `MirrorDrift`).
+- **[Keio Computing and Sensing Group (Yoshioka Lab)](https://keio-csg.github.io/)** & **[Isogawa Lab](https://isogawa.ics.keio.ac.jp/)** *(Keio University / [SecLab](https://seclab.jp/))* — Full-waveform LiDAR datasets, real-time FWL transformers, ghost removal, and waveform-based jamming recovery (`Ghost-FWL`, `FWL-ToPM`, `PULSAR-Net`).
 - **[Stanford Computational Imaging Lab](https://www.computationalimaging.org/)** *(Gordon Wetzstein)* — Single-photon 3D imaging, confocal NLOS, diffuse tomography, and transient light transport.
 - **[Toronto Computational Imaging Lab](https://www.cs.toronto.edu/~lindell/)** *(David B. Lindell)* — Transient NeRF, Flying with Photons, Transientangelo, and single-photon vision.
 - **[Princeton Computational Imaging Lab](https://light.princeton.edu/)** *(Felix Heide)* — Neural LiDAR DSP for automotive full waveforms, gated imaging, and learned NLOS embeddings.
