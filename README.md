@@ -34,6 +34,11 @@ Unlike conventional discrete-return LiDARs that compress each laser shot into on
   [[arXiv]](https://arxiv.org/abs/2604.00371) [[Code]](https://github.com/Keio-CSG/PULSAR-Net) [[Project]](https://keio-csg.github.io/PULSAR_Net_project_page/)  
   Recovers authentic 3D point clouds under high-frequency laser jamming by exploiting intermediate full-waveform representations and simultaneous multi-laser patterns with an axial spatial-temporal attention U-Net.
 
+- **Learning to Suppress SPAD-based LiDAR Flare (PILF)** *(ECCV 2026)*  
+  Xuanya Zhu, Linghao Shen  
+  [[Paper]](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4302.pdf) [[arXiv]](https://arxiv.org/abs/2607.03247)  
+  Reformulates SPAD LiDAR flare suppression as semantic segmentation (`PILF`), treating first/second echoes and ambient illumination as distinct physical modalities to remove retroreflector pile-up flare on a real-world SPAD flare dataset.
+
 - **Ghost-FWL: A Large-Scale Full-Waveform LiDAR Dataset for Ghost Detection and Removal** *(CVPR 2026)*  
   Kazuma Ikeda, Ryosei Hara, Rokuto Nagata, Ozora Sako, Zihao Ding, Takahiro Kado, Ibuki Fujioka, Taro Beppu, Mariko Isogawa, Kentaro Yoshioka  
   [[arXiv]](https://arxiv.org/abs/2603.28224) [[Code]](https://github.com/Keio-CSG/Ghost-FWL) [[Dataset]](https://huggingface.co/datasets/ryhara/Ghost-FWL) [[Project]](https://keio-csg.github.io/Ghost-FWL/)  
