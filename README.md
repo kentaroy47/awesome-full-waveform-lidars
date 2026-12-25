@@ -59,6 +59,26 @@ Unlike conventional discrete-return LiDARs that compress each laser shot into on
   [[Paper]](https://openaccess.thecvf.com/content/ICCV2025/papers/Scheuble_Lidar_Waveforms_are_Worth_40x128x33_Words_ICCV_2025_paper.pdf) [[Code]](https://github.com/princeton-computational-imaging/NeuralLidarDSP) [[Project]](https://light.princeton.edu/publication/lidar-transformers/)  
   Replaces per-beam peak finding with a transformer-based Neural DSP that jointly attends across neighboring raw automotive LiDAR waveforms, substantially improving multi-echo reconstruction in fog and low-SNR regimes.
 
+- **Robust 3D Object Detection Using Probabilistic Point Clouds from Single-Photon LiDARs** *(ICCV 2025)*  
+  Bhavya Goyal, Felipe Gutierrez-Barragan, Wei Lin, Andreas Velten, Yin Li, Mohit Gupta  
+  [[arXiv]](https://arxiv.org/abs/2508.00169) [[Code]](https://github.com/bhavyagoyal/ppc) [[Project]](https://bhavyagoyal.github.io/ppc/)  
+  Introduces Probabilistic Point Clouds derived from raw single-photon LiDAR histograms and uncertainty-aware sampling/filtering modules to boost long-range and low-albedo 3D object detection under strong ambient light.
+
+- **Polarization Wavefront Lidar: Learning Large Scene Reconstruction from Polarized Wavefronts** *(CVPR 2024)*  
+  Dominik Scheuble, Chenyang Lei, Seung-Hwan Baek, Mario Bijelic, Felix Heide  
+  [[Paper]](https://openaccess.thecvf.com/content/CVPR2024/html/Scheuble_Polarization_Wavefront_Lidar_Learning_Large_Scene_Reconstruction_from_Polarized_Wavefronts_CVPR_2024_paper.html) [[arXiv]](https://arxiv.org/abs/2406.03461) [[Code]](https://github.com/princeton-computational-imaging/PolLidar) [[Project]](https://light.princeton.edu/publication/pollidar/)  
+  Captures time-resolved polarimetric LiDAR wavefronts over long automotive ranges and learns joint reconstruction of dense depth, surface normals, and material cues.
+
+- **Multi-Echo LiDAR for 3D Object Detection** *(ICCV 2021)*  
+  Yunze Man, Xinshuo Weng, Prasanna Kumar Sivakumar, Matthew O'Toole, Kris M. Kitani  
+  [[Paper]](https://openaccess.thecvf.com/content/ICCV2021/html/Man_Multi-Echo_LiDAR_for_3D_Object_Detection_ICCV_2021_paper.html)  
+  Proposes `MSLiD`, a 3D object detector that fuses multi-echo returns with reflectance and ambient light intensity to better localize occluded and partially transmissive objects.
+
+- **PixSet: An Opportunity for 3D Computer Vision to Go Beyond Point Clouds With a Full-Waveform LiDAR Dataset** *(IEEE ITSC 2021)*  
+  Jean-Luc Déziel, Pierre Merriaux, Francis Tremblay, Dave Lessard, Dominique Plourde, Julien Stanguennec, Pierre Goulet, Pierre Olivier  
+  [[Paper]](https://doi.org/10.1109/ITSC48978.2021.9565047) [[arXiv]](https://arxiv.org/abs/2102.12010) [[Code]](https://github.com/leddartech/pioneer.das.api)  
+  Introduces an open urban autonomous driving dataset pairing full-waveform solid-state flash LiDAR (Leddar Pixell) captures with 3D bounding-box annotations across ~29K frames.
+
 - **FWNet: Semantic Segmentation for Full-Waveform LiDAR Data Using Deep Learning** *(Sensors 2020)*  
   Takayuki Shinohara, Haoyi Xiu, Masashi Matsuoka  
   [[Paper]](https://doi.org/10.3390/s20123568)  
@@ -90,6 +110,11 @@ Unlike conventional discrete-return LiDARs that compress each laser shot into on
   [[arXiv]](https://arxiv.org/abs/2512.06080) [[Code]](https://github.com/facebookresearch/shoot-bounce-3d) [[Project]](https://shoot-bounce-3d.github.io)  
   Decomposes single-shot flash LiDAR transients into direct and two-bounce indirect components to reconstruct occluded 3D geometry behind foreground objects.
 
+- **Transient LASSO: Transient Large-Scale Scene Reconstruction** *(SIGGRAPH Asia 2025)*  
+  Dominik Scheuble, Andrea Ramazzina, Hanno Holzhüter, Stefano Gasperini, Steven Peters, Federico Tombari, Mario Bijelic, Felix Heide  
+  [[Paper]](https://doi.org/10.1145/3757377.3763911) [[Project]](https://light.princeton.edu/publication/transient-lasso/)  
+  Reconstructs large-scale outdoor driving scenes (up to 200 m) directly from raw picosecond transient LiDAR trajectories by jointly modeling back-reflected and high-flux ambient components into geometry, normals, and reflectivity.
+
 - **Neural Inverse Rendering from Propagating Light** *(CVPR 2025, Best Student Paper Award)*  
   Anagh Malik, Benjamin Attal, Andrew Xie, Matthew O'Toole, David B. Lindell  
   [[arXiv]](https://arxiv.org/abs/2506.05347) [[Project]](https://anaghmalik.com/InvProp/)  
@@ -104,6 +129,11 @@ Unlike conventional discrete-return LiDARs that compress each laser shot into on
   Anagh Malik, Noah Juravsky, Ryan Po, Gordon Wetzstein, Kiriakos N. Kutulakos, David B. Lindell  
   [[arXiv]](https://arxiv.org/abs/2404.06493) [[Code]](https://github.com/anaghmalik/FlyingWithPhotons)  
   Synthesizes novel-viewpoint transient videos of propagating light pulses at picosecond resolution from multi-view single-photon captures, accounting for relativistic light-travel effects.
+
+- **HOLI-1-to-3: Transient-Enhanced Holistic Image-to-3D Generation** *(IEEE TPAMI 2024)*  
+  Siyuan Shen, Suan Xia, Xingyue Peng, Ziyu Wang, Yingsheng Zhu, Shiying Li, Jingyi Yu  
+  [[Paper]](https://doi.org/10.1109/TPAMI.2024.3463875)  
+  Augments single-image 3D generation with multi-bounce transient measurements to recover geometrically accurate back-facing and occluded object regions.
 
 - **PlatoNeRF: 3D Reconstruction in Plato's Cave via Single-View Two-Bounce Lidar** *(CVPR 2024, Oral, Best Paper Finalist)*  
   Tzofi Klinghoffer, Xiaoyu Xiang, Siddharth Somasundaram, Yuchen Fan, Christian Richardt, Ramesh Raskar, Rakesh Ranjan  
@@ -129,6 +159,16 @@ Unlike conventional discrete-return LiDARs that compress each laser shot into on
   Siyuan Shen, Zi Wang, Ping Liu, Zhengqing Pan, Ruiqian Li, Tian Gao, Shiying Li, Jingyi Yu  
   [[Paper]](https://doi.org/10.1109/TPAMI.2021.3076062) [[arXiv]](https://arxiv.org/abs/2101.00373) [[Code]](https://github.com/zeromakerplus/NeTF_public)  
   Pioneers neural implicit fields for transient light transport, recovering both 3D density and surface normals of hidden objects from spherical transient integrals.
+
+- **TöRF: Time-of-Flight Radiance Fields for Dynamic Scene View Synthesis** *(NeurIPS 2021)*  
+  Benjamin Attal, Eliot Laidlaw, Aaron Gokaslan, Changil Kim, Christian Richardt, James Tompkin, Matthew O'Toole  
+  [[arXiv]](https://arxiv.org/abs/2109.15271) [[Code]](https://github.com/benattal/torf)  
+  Replaces depth-only supervision with physically modeled raw time-of-flight phasor measurements inside neural radiance fields for accurate dynamic scene view synthesis and geometry.
+
+- **Non-Line-of-Sight Reconstruction Using Efficient Transient Rendering** *(ACM TOG / SIGGRAPH 2020)*  
+  Julian Iseringhausen, Matthias B. Hullin  
+  [[Paper]](https://doi.org/10.1145/3368314) [[arXiv]](https://arxiv.org/abs/1809.08044)  
+  Solves non-line-of-sight inverse problems via analysis-by-synthesis with an efficient transient renderer handling arbitrary non-confocal geometries and complex occlusions.
 
 ---
 
@@ -181,10 +221,25 @@ Unlike conventional discrete-return LiDARs that compress each laser shot into on
   [[arXiv]](https://arxiv.org/abs/2409.18337) [[Code]](https://github.com/lucask07/spad_photon_inhibition) [[Project]](https://wisionlab.com/project/inhibition)  
   Introduces adaptive spatial-temporal SPAD pixel inhibition policies that selectively disable redundant photon detections to slash power and bandwidth while maintaining 3D accuracy.
 
+- **Time-Resolved MNIST Dataset for Single-Photon Recognition** *(ECCV 2024 Workshop)*  
+  Aleksi Suonsivu, Lauri Salmela, Edoardo Peretti, Leevi Uosukainen, Radu Ciprian Bilcu, Giacomo Boracchi  
+  [[arXiv]](https://arxiv.org/abs/2410.16744)  
+  Provides a physically simulated SPAD photon-stream benchmark (`TR-MNIST`) for studying recognition directly from asynchronous time-resolved photon arrivals.
+
 - **Learned Compressive Representations for Single-Photon 3D Imaging** *(ICCV 2023)*  
   Felipe Gutierrez-Barragan, Fangzhou Mu, Andrei Ardelean, Atul Ingle, Claudio Bruschini, Edoardo Charbon, Yin Li, Mohit Gupta, Andreas Velten  
   [[arXiv]](https://arxiv.org/abs/2207.11643) [[Code]](https://github.com/felipegb94/learned-compressive-spad-histograms-iccv2023)  
   Jointly optimizes in-pixel linear histogram compression and downstream neural depth estimation end to end, reducing SPAD data rates by up to two orders of magnitude.
+
+- **Consistent Direct Time-of-Flight Video Depth Super-Resolution (DVSR)** *(CVPR 2023)*  
+  Zhanghao Sun, Wei Ye, Jinhui Xiong, Gyeongmin Choe, Jialiang Wang, Shuochen Su, Rakesh Ranjan  
+  [[Paper]](https://openaccess.thecvf.com/content/CVPR2023/html/Sun_Consistent_Direct_Time-of-Flight_Video_Depth_Super-Resolution_CVPR_2023_paper.html) [[arXiv]](https://arxiv.org/abs/2211.08658) [[Code]](https://github.com/facebookresearch/DVSR) [[Project]](https://zhsun0357.github.io/consistent_dtof_video/)  
+  Performs temporally consistent video depth super-resolution by fusing mobile RGB frames with raw coarse-zone dToF histograms.
+
+- **Boosting Photon-Efficient Image Reconstruction with a Unified Deep Neural Network** *(IEEE TPAMI 2023)*  
+  Jiayong Peng, Zhiwei Xiong, Hao Tan, Xin Huang, Zheng-Ping Li, Feihu Xu  
+  [[Paper]](https://doi.org/10.1109/TPAMI.2022.3200745)  
+  Unifies single-photon reflectivity and depth recovery under a single multi-scale neural architecture resilient to extreme low-photon and high-background regimes.
 
 - **Count-Free Single-Photon 3D Imaging with Race Logic** *(IEEE TPAMI 2023)*  
   Atul Ingle, David Maier  
@@ -201,15 +256,40 @@ Unlike conventional discrete-return LiDARs that compress each laser shot into on
   [[arXiv]](https://arxiv.org/abs/2209.13362) [[Code]](https://github.com/zju3dv/deltar)  
   Fuses raw multi-zone commodity dToF histograms (ST VL53L5CX) with monocular RGB via attention-based point-to-region matching and introduces the `ZJU-L5` benchmark.
 
+- **3D Scene Inference from Transient Histograms** *(ECCV 2022)*  
+  Sacha Jungerman, Atul Ingle, Yin Li, Mohit Gupta  
+  [[arXiv]](https://arxiv.org/abs/2211.05094)  
+  Infers room layouts, object poses, and human activity directly from a single spatially unresolving SPAD transient histogram without spatial scanning or lenses.
+
+- **Adaptive Gating for Single-Photon 3D Imaging** *(CVPR 2022)*  
+  Ryan Po, Adithya Pediredla, Ioannis Gkioulekas  
+  [[Paper]](https://openaccess.thecvf.com/content/CVPR2022/html/Po_Adaptive_Gating_for_Single-Photon_3D_Imaging_CVPR_2022_paper.html) [[arXiv]](https://arxiv.org/abs/2111.15047) [[Code]](https://github.com/cmu-ci-lab/adaptive-gating-spad)  
+  Formulates closed-loop time-gating schedules for SPAD arrays that mitigate dead-time pile-up distortion and dynamically focus measurements onto scene depths of interest.
+
 - **Compressive Single-Photon 3D Cameras** *(CVPR 2022)*  
   Felipe Gutierrez-Barragan, Atul Ingle, Trevor Seets, Mohit Gupta, Andreas Velten  
   [[Code]](https://github.com/felipegb94/compressive-spad-lidar-cvpr22) [[Project]](https://pages.cs.wisc.edu/~felipe/project-pages/2022-compressive-histograms/)  
   Analyzes compressive coding functions that project high-resolution SPAD transient histograms onto a handful of per-pixel measurements on sensor.
 
+- **Pixels2Pose: Super-Resolution Time-of-Flight Imaging for 3D Pose Estimation** *(Science Advances 2022)*  
+  Alice Ruget, Max Tyler, Germán Mora Martín, Stirling Scholes, Feng Zhu, Istvan Gyongy, Brent Hearn, Steve McLaughlin, Abderrahim Halimi, Jonathan Leach  
+  [[Paper]](https://doi.org/10.1126/sciadv.ade0123)  
+  Reconstructs high-resolution depth maps and 3D human body poses directly from ultra-low-resolution (32×32) SPAD time-of-flight histograms at high frame rates.
+
 - **Low-Cost SPAD Sensing for Non-Line-Of-Sight Tracking, Material Classification and Depth Imaging** *(ACM TOG / SIGGRAPH 2021)*  
   Clara Callenberg, Zheng Shi, Felix Heide, Matthias B. Hullin  
   [[Paper]](https://doi.org/10.1145/3450626.3459824) [[Code]](https://github.com/ComputationalLightTransport/CheapSPAD)  
   Demonstrates how raw histograms read from commodity smartphone proximity SPADs enable depth imaging, material classification, and NLOS tracking.
+
+- **High-Flux Single-Photon Lidar** *(Optica 2021)*  
+  Joshua Rapp, Yanting Ma, Robin M. A. Dawson, Vivek K. Goyal  
+  [[Paper]](https://doi.org/10.1364/OPTICA.403190)  
+  Models SPAD dead-time statistics as a Markov chain to accurately invert severe pile-up distortions and extend single-photon LiDAR to high-flux daylight operation.
+
+- **iToF2dToF: A Robust and Flexible Representation for Data-Driven Time-of-Flight Imaging** *(IEEE TCI 2021)*  
+  Felipe Gutierrez-Barragan, Huaijin Chen, Mohit Gupta, Andreas Velten, Jinwei Gu  
+  [[Paper]](https://doi.org/10.1109/TCI.2021.3126533) [[arXiv]](https://arxiv.org/abs/2103.07087)  
+  Bridges indirect and direct ToF modalities by lifting multi-frequency correlation measurements into unified transient-like dToF representations for learned multipath removal.
 
 - **Disambiguating Monocular Depth Estimation with a Single Transient** *(ECCV 2020)*  
   Mark Nishimura, David B. Lindell, Christopher A. Metzler, Gordon Wetzstein  
@@ -220,6 +300,11 @@ Unlike conventional discrete-return LiDARs that compress each laser shot into on
   Jiayong Peng, Zhiwei Xiong, Xin Huang, Zheng-Ping Li, Dong Liu, Feihu Xu  
   [[arXiv]](https://arxiv.org/abs/2007.13279) [[Code]](https://github.com/JiayongO-O/PENonLocal)  
   Captures long-range spatial-temporal correlations in raw SPAD volumes to reconstruct dense depth down to ~1 signal photon per pixel under strong background light.
+
+- **SPADnet: Deep RGB-SPAD Sensor Fusion Assisted by Monocular Depth Estimation** *(Optics Express 2020)*  
+  Zhanghao Sun, David B. Lindell, Olav Solgaard, Gordon Wetzstein  
+  [[Paper]](https://doi.org/10.1364/OE.392386)  
+  Fuses noisy SPAD photon histograms with monocular RGB depth priors for high-resolution 3D reconstruction under extreme ambient light and low photon counts.
 
 - **Real-Time 3D Reconstruction from Single-Photon Lidar Data Using Plug-and-Play Point Cloud Denoisers** *(Nature Communications 2019)*  
   Julián Tachella, Yoann Altmann, Nicolas Mellado, Aongus McCarthy, Rachael Tobin, Gerald S. Buller, Jean-Yves Tourneret, Stephen McLaughlin  
@@ -256,6 +341,11 @@ Unlike conventional discrete-return LiDARs that compress each laser shot into on
   [[Paper]](https://doi.org/10.1126/science.1246775) [[Code]](https://github.com/dheera/first-photon-imaging)  
   Landmark demonstration that accurate 3D shape and reflectivity can be recovered from just the very first detected photon per pixel by exploiting spatial correlations.
 
+- **Temporal Frequency Probing for 5D Transient Analysis of Global Light Transport** *(ACM TOG / SIGGRAPH 2014)*  
+  Matthew O'Toole, Felix Heide, Lei Xiao, Matthias B. Hullin, Wolfgang Heidrich, Kiriakos N. Kutulakos  
+  [[Paper]](https://doi.org/10.1145/2601097.2601103)  
+  Synchronizes spatial light modulation with temporal ToF probing to directly isolate individual time-of-flight and multi-bounce light-transport components.
+
 - **Femto-Photography: Capturing and Visualizing the Propagation of Light** *(ACM TOG / SIGGRAPH 2013)*  
   Andreas Velten, Di Wu, Adrián Jarabo, Belén Masiá, Christopher Barsi, Chinmaya Joshi, Everett Lawson, Moungi Bawendi, Diego Gutierrez, Ramesh Raskar  
   [[Paper]](https://doi.org/10.1145/2461912.2461928)  
@@ -277,20 +367,40 @@ Unlike conventional discrete-return LiDARs that compress each laser shot into on
   [[Paper]](https://doi.org/10.1038/s41586-026-10502-x)  
   Demonstrates practical non-line-of-sight reconstruction using off-the-shelf consumer dToF LiDARs by harnessing natural sensor motion to synthesize dense transient apertures.
 
+- **DENALI: A Dataset Enabling Non-Line-of-Sight Spatial Reasoning with Low-Cost LiDARs** *(arXiv 2026)*  
+  Nikhil Behari, Diego Rivero, Luke Apostolides, Suman Ghosh, Paul Pu Liang, Ramesh Raskar  
+  [[arXiv]](https://arxiv.org/abs/2604.16201) [[Project]](https://nikhilbehari.github.io/denali/)  
+  Introduces a 72,000-histogram dataset captured with low-cost dToF LiDARs to benchmark data-driven non-line-of-sight spatial reasoning and hidden-object localization.
+
 - **Generalizable Non-Line-of-Sight Imaging with Learnable Physical Priors** *(ICCV 2025)*  
   Shida Sun, Yue Li, Yueyi Zhang, Zhiwei Xiong  
   [[Paper]](https://openaccess.thecvf.com/content/ICCV2025/html/Sun_Generalizable_Non-Line-of-Sight_Imaging_with_Learnable_Physical_Priors_ICCV_2025_paper.html) [[arXiv]](https://arxiv.org/abs/2409.14011) [[Code]](https://github.com/ssd1051/NLOS-LPP)  
   Combines Learnable Path Compensation (LPC) and Adaptive Phasor Fields (APF) to generalize deep NLOS reconstruction across different sensor geometries and low-SNR captures.
+
+- **TransiT: Transient Transformer for Non-Line-of-Sight Videography** *(ICCV 2025)*  
+  Ruiqian Li, Siyuan Shen, Suan Xia, Ziheng Wang, Xingyue Peng, Chengxuan Song, Yingsheng Zhu, Tao Wu, Shiying Li, Jingyi Yu  
+  [[arXiv]](https://arxiv.org/abs/2503.11328) [[Code]](https://github.com/wangzh1/TransiT)  
+  Learns spatiotemporal transient attention over sparse measurements to reconstruct crisp dynamic non-line-of-sight videos of moving hidden scenes.
 
 - **Toward Dynamic Non-Line-of-Sight Imaging with Mamba Enforced Temporal Consistency** *(NeurIPS 2024)*  
   Yue Li, Yi Sun, Shida Sun, Juntian Ye, Yueyi Zhang, Feihu Xu, Zhiwei Xiong  
   [[Paper]](https://openreview.net/forum?id=nLSLbJgL7f) [[Code]](https://github.com/Depth2World/Dynamic_NLOS)  
   Uses spatial-temporal state-space models (Mamba) to enforce temporal consistency across noisy transient sequences for dynamic NLOS video reconstruction.
 
+- **Real-Time Non-Line-of-Sight Computational Imaging Using Spectrum Filtering and Motion Compensation** *(Nature Computational Science 2024)*  
+  Jun-Tian Ye, Yi Sun, Wenwen Li, Jian-Wei Zeng, Yu Hong, Zheng-Ping Li, Xin Huang, Xianghui Xue, Xin Yuan, Feihu Xu, Xiankang Dou, Jian-Wei Pan  
+  [[Paper]](https://doi.org/10.1038/s43588-024-00722-4)  
+  Combines frequency-domain wave spectrum filtering with interleaved motion compensation to enable live, room-scale non-line-of-sight video reconstruction at 4 fps.
+
 - **NLOST: Non-Line-of-Sight Imaging With Transformer** *(CVPR 2023)*  
   Yue Li, Jiayong Peng, Juntian Ye, Yueyi Zhang, Feihu Xu, Zhiwei Xiong  
   [[Paper]](https://openaccess.thecvf.com/content/CVPR2023/papers/Li_NLOST_Non-Line-of-Sight_Imaging_With_Transformer_CVPR_2023_paper.pdf) [[Code]](https://github.com/Depth2World/NLOST)  
   Introduces a transformer encoder-decoder over 3D transient volumes to model both local and long-range spatiotemporal correlations in hidden-scene reconstruction.
+
+- **Non-Line-of-Sight Snapshots and Background Mapping with an Active Corner Camera** *(Nature Communications 2023)*  
+  Sheila Seidel, Hoover Rueda-Chacón, Iris Cusini, Federica Villa, Franco Zappa, Christopher Yu, Vivek K. Goyal  
+  [[Paper]](https://doi.org/10.1038/s41467-023-39327-2)  
+  Exploits vertical corner edges as natural optical apertures with active SPAD illumination to map hidden room layouts and track moving subjects in single snapshots.
 
 - **Physics to the Rescue: Deep Non-Line-of-Sight Reconstruction for High-Speed Imaging** *(CVPR 2022)*  
   Fangzhou Mu, Sicheng Mo, Jiayong Peng, Xiaochun Liu, Ji Hyun Nam, Siddeshwar Raghavan, Andreas Velten, Yin Li  
@@ -312,6 +422,11 @@ Unlike conventional discrete-return LiDARs that compress each laser shot into on
   [[arXiv]](https://arxiv.org/abs/1911.13293) [[Code]](https://github.com/computational-imaging/nlos-dlct)  
   Extends the Light-Cone Transform to jointly estimate both hidden-object albedo and oriented surface normals via directional vector fields.
 
+- **Imaging Behind Occluders Using Two-Bounce Light** *(ECCV 2020)*  
+  Connor Henley, Tomohiro Maeda, Tristan Swedish, Ramesh Raskar  
+  [[Paper]](https://doi.org/10.1007/978-3-030-58526-6_34)  
+  Reconstructs the 3D shape of hidden objects behind foreground occluders by analyzing shadows cast in two-bounce transient LiDAR returns.
+
 - **Non-Line-of-Sight Imaging Using Phasor-Field Virtual Wave Optics** *(Nature 2019)*  
   Xiaochun Liu, Ibón Guillén, Marco La Manna, Ji Hyun Nam, Syed Azer Reza, Toan Huu Le, Adrian Jarabo, Diego Gutierrez, Andreas Velten  
   [[arXiv]](https://arxiv.org/abs/1810.07535)  
@@ -332,6 +447,11 @@ Unlike conventional discrete-return LiDARs that compress each laser shot into on
   [[Paper]](https://doi.org/10.1038/nature25489)  
   Introduces confocal SPAD scanning and the closed-form Light-Cone Transform (LCT), accelerating 3D NLOS reconstruction by orders of magnitude.
 
+- **Diffuse Mirrors: 3D Reconstruction from Diffuse Indirect Illumination Using Inexpensive Time-of-Flight Sensors** *(CVPR 2014)*  
+  Felix Heide, Lei Xiao, Wolfgang Heidrich, Matthias B. Hullin  
+  [[Paper]](https://doi.org/10.1109/CVPR.2014.418)  
+  Demonstrates non-line-of-sight 3D localization and reconstruction using low-cost photonic mixer device (PMD) ToF sensors instead of ultrafast streak cameras.
+
 - **Recovering Three-Dimensional Shape Around a Corner Using Ultrafast Time-of-Flight Imaging** *(Nature Communications 2012)*  
   Andreas Velten, Thomas Willwacher, Otkrist Gupta, Ashok Veeraraghavan, Moungi G. Bawendi, Ramesh Raskar  
   [[Paper]](https://doi.org/10.1038/ncomms1747)  
@@ -345,6 +465,11 @@ Unlike conventional discrete-return LiDARs that compress each laser shot into on
 
 *Seeing through fog, smoke, diffusers, and adverse weather via full-waveform LiDAR, time-resolved scattering models, and range-gated active sensors.*
 
+- **Enhancing LiDAR Performance under Fog with Adaptive Multi-Echo and Feature-Based Filtering** *(SAE WCX 2026)*  
+  Seiya Kaito, Shengchao Zheng, Ibuki Fujioka, Taro Beppu  
+  [[Paper]](https://doi.org/10.4271/2026-01-0011)  
+  Combines adaptive multi-echo waveform processing with feature-based filtering to suppress dense-fog backscatter while preserving distant automotive targets.
+
 - **Fog-FWL: A Large-Scale Full-Waveform LiDAR Dataset for Recovering Fog-Hidden Objects** *(arXiv 2026)*  
   Kazuma Ikeda, Kotaro Oishi, Ryosei Hara, Ryo Yoshida, Takahiro Kado, Ibuki Fujioka, Taro Beppu, Mariko Isogawa, Kentaro Yoshioka  
   [[arXiv]](https://arxiv.org/abs/2611.16742)  
@@ -354,6 +479,11 @@ Unlike conventional discrete-return LiDARs that compress each laser shot into on
   Amanpreet Walia, Stefanie Walz, Mario Bijelic, Fahim Mannan, Frank Julca-Aguilar, Michael Langer, Werner Ritter, Felix Heide  
   [[arXiv]](https://arxiv.org/abs/2112.02416) [[Code]](https://github.com/princeton-computational-imaging/Gated2Gated)  
   Trains dense depth estimation from temporally gated active illumination slices self-supervised using range-intensity gate profiles without LiDAR ground-truth labels.
+
+- **Full Waveform LiDAR for Adverse Weather Conditions** *(IEEE TVT 2020)*  
+  Andrew M. Wallace, Abderrahim Halimi, Gerald S. Buller  
+  [[Paper]](https://doi.org/10.1109/TVT.2020.2989148)  
+  Analyzes full-waveform and time-correlated single-photon LiDAR echo modeling to separate distributed fog/rain backscatter from solid target reflections.
 
 - **Three-Dimensional Imaging Through Scattering Media Based on Confocal Diffuse Tomography** *(Nature Communications 2020)*  
   David B. Lindell, Gordon Wetzstein  
@@ -370,6 +500,16 @@ Unlike conventional discrete-return LiDARs that compress each laser shot into on
   [[arXiv]](https://arxiv.org/abs/1902.04997) [[Code]](https://github.com/gruberto/Gated2Depth)  
   Estimates dense, long-range, adverse-weather-resistant depth maps in real time from three temporally gated active illumination slices.
 
+- **Three-Dimensional Single-Photon Imaging Through Obscurants** *(Optics Express 2019)*  
+  Rachael Tobin, Abderrahim Halimi, Aongus McCarthy, Martin Laurenzis, Frank Christnacher, Gerald S. Buller  
+  [[Paper]](https://doi.org/10.1364/OE.27.004590)  
+  Demonstrates long-range 3D single-photon LiDAR imaging through dense fog, smoke, and water spray using time-correlated photon histograms and Bayesian multi-surface reconstruction.
+
+- **Towards Photography Through Realistic Fog** *(IEEE ICCP 2018)*  
+  Guy Satat, Matthew Tancik, Ramesh Raskar  
+  [[Paper]](https://doi.org/10.1109/ICCPHOT.2018.8368463)  
+  Uses picosecond SPAD time-resolved measurements and gamma-distribution backscatter modeling to separate ballistic target photons from volumetric fog scattering.
+
 - **Object Classification Through Scattering Media with Deep Learning on Time Resolved Measurement** *(Optics Express 2017)*  
   Guy Satat, Matthew Tancik, Otkrist Gupta, Barmak Heshmat, Ramesh Raskar  
   [[Paper]](https://doi.org/10.1364/OE.25.017466)  
@@ -381,23 +521,32 @@ Unlike conventional discrete-return LiDARs that compress each laser shot into on
 
 ## Datasets & Benchmarks
 
-- **Fog-FWL** *(Keio-CSG, arXiv 2026)* — [[arXiv]](https://arxiv.org/abs/2611.16742)  
-  7,527 real foggy mobile full-waveform LiDAR frames and 12,000 simulated frames with histogram-level object/fog/noise annotations and 3D bounding boxes.
-
 - **FWL-ToPM-OOD** *(Keio-CSG, NeurIPS 2026)* — [[Dataset]](https://huggingface.co/datasets/keio-csg/FWL-ToPM-OOD) [[Code]](https://github.com/Keio-CSG/FWL-ToPM)  
   Out-of-distribution evaluation split for benchmarking real-time full-waveform LiDAR transformers under novel sensor geometries and environments.
+
+- **SP-TransientBench (STB)** *(ECCV 2026)* — [[Dataset]](https://huggingface.co/datasets/shuinb/SP-TransientBench) [[Project]](https://shuinb.github.io/SP-TransientBench/)  
+  Real-captured multi-task single-photon LiDAR benchmark with full per-pixel ToF histograms, calibrated multi-view poses, depth, and 3D semantic labels.
 
 - **Ghost-FWL** *(Keio-CSG, CVPR 2026)* — [[Dataset]](https://huggingface.co/datasets/ryhara/Ghost-FWL) [[Code]](https://github.com/Keio-CSG/Ghost-FWL) [[Project]](https://keio-csg.github.io/Ghost-FWL/)  
   Large-scale annotated mobile full-waveform LiDAR dataset (24K frames across 10 indoor/outdoor scenes, 7.5B peak-level annotations) for multi-path ghost detection and removal.
 
-- **SP-TransientBench (STB)** *(ECCV 2026)* — [[Dataset]](https://huggingface.co/datasets/shuinb/SP-TransientBench) [[Project]](https://shuinb.github.io/SP-TransientBench/)  
-  Real-captured multi-task single-photon LiDAR benchmark with full per-pixel ToF histograms, calibrated multi-view poses, depth, and 3D semantic labels.
+- **Fog-FWL** *(Keio-CSG, arXiv 2026)* — [[arXiv]](https://arxiv.org/abs/2611.16742)  
+  7,527 real foggy mobile full-waveform LiDAR frames and 12,000 simulated frames with histogram-level object/fog/noise annotations and 3D bounding boxes.
+
+- **DENALI** *(MIT, arXiv 2026)* — [[arXiv]](https://arxiv.org/abs/2604.16201) [[Project]](https://nikhilbehari.github.io/denali/)  
+  72,000 full time-resolved histograms captured with low-cost dToF LiDARs in multi-bounce scenes for non-line-of-sight spatial reasoning.
+
+- **Time-Resolved MNIST (TR-MNIST)** *(ECCV 2024 Workshop)* — [[arXiv]](https://arxiv.org/abs/2410.16744)  
+  Physically simulated SPAD timestamped photon-stream benchmark for single-photon recognition algorithms.
 
 - **TransientNeRF SPAD Datasets** *(Malik et al., NeurIPS 2023)* — [[Dataset & Code]](https://github.com/anaghmalik/TransientNeRF)  
   Real and synthetic multi-view SPAD transient histogram captures for neural rendering and few-view 3D reconstruction.
 
 - **ZJU-L5 Dataset (DELTAR)** *(Li et al., ECCV 2022)* — [[Dataset & Code]](https://github.com/zju3dv/deltar)  
   Real-world indoor benchmark pairing raw multi-zone commodity dToF histograms (ST VL53L5CX) with calibrated RGB-D ground truth.
+
+- **PixSet** *(LeddarTech, IEEE ITSC 2021)* — [[Paper]](https://doi.org/10.1109/ITSC48978.2021.9565047) [[arXiv]](https://arxiv.org/abs/2102.12010) [[Code]](https://github.com/leddartech/pioneer.das.api)  
+  ~29K urban autonomous driving frames combining full-waveform solid-state flash LiDAR (Leddar Pixell), cameras, radar, IMU, and 3D bounding boxes.
 
 - **Seeing Through Fog (DENSE) Dataset** *(Bijelic et al., CVPR 2020)* — [[Dataset & Code]](https://github.com/princeton-computational-imaging/SeeingThroughFog)  
   Real adverse-weather automotive dataset featuring multi-echo LiDAR, gated active camera, RGB, radar, and FIR thermal sensors across fog, snow, and rain.
@@ -426,6 +575,9 @@ Unlike conventional discrete-return LiDARs that compress each laser shot into on
 
 - **Differentiable Transient Rendering** *(Yi et al., ACM TOG / SIGGRAPH Asia 2021)* — [[GitHub]](https://github.com/KAIST-VCLAB/dtransient-rendering) [[arXiv]](https://arxiv.org/abs/2206.06193)  
   Differentiable transient path tracer computing gradients of time-resolved light transport with respect to scene geometry and reflectance parameters.
+
+- **Ellipsoidal Path Connections for Time-Gated Rendering** *(Pediredla et al., ACM TOG / SIGGRAPH 2019)* — [[Paper]](https://doi.org/10.1145/3306346.3323016)  
+  Introduces unbiased ellipsoidal path-space sampling for orders-of-magnitude faster Monte Carlo transient and time-gated rendering.
 
 - **A Framework for Transient Rendering (MitsubaToF)** *(Jarabo et al., ACM TOG / SIGGRAPH Asia 2014)* — [[Paper]](https://doi.org/10.1145/2661229.2661251)  
   Foundational physically-based transient path tracing framework and density estimation techniques for time-resolved light transport simulation.
