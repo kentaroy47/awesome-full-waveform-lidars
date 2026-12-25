@@ -4,18 +4,19 @@ Contributions are warmly welcomed! If you know of a paper, dataset, simulator, o
 
 ## Entry Format
 
-Please follow the formatting convention used in `README.md` (sorted reverse-chronologically within each section):
+Please follow the formatting convention used in `README.md`:
 
 ```markdown
 - **Paper Title** *(Venue Year)*  
   Author 1, Author 2, Author 3  
-  [[arXiv]](https://arxiv.org/abs/XXXX.XXXXX) [[Code]](https://github.com/org/repo) [[Project]](https://example.org/)  
-  One-sentence technical summary highlighting the waveform/transient modeling contribution.
+  [[Paper]](https://doi.org/...) [[arXiv]](https://arxiv.org/abs/XXXX.XXXXX) [[Code]](https://github.com/org/repo) [[Dataset]](https://huggingface.co/datasets/...) [[Project]](https://example.org/)  
+  One-sentence technical summary highlighting the waveform or transient modeling contribution.
 ```
 
 ## Guidelines
 
-1. **Scope**: Keep entries focused on full-waveform LiDAR, transient / time-resolved imaging, SPAD / dToF histogram vision, scattering-media active imaging, or directly enabling datasets and simulators.
-2. **Verified Links**: Use canonical links (arXiv, DOI, CVF Open Access, official GitHub repositories, or official project pages) and confirm that all links resolve cleanly.
-3. **Concise Descriptions**: Keep each summary to one clear, factual sentence explaining what is new and why full waveforms or transient histograms matter.
-4. **One Addition per Bullet**: Place the entry in the most relevant section; if it spans multiple categories, add a brief cross-reference rather than duplicating the full entry.
+1. **Scope**: Keep entries focused on full-waveform LiDAR, transient / time-resolved imaging, SPAD / dToF histogram vision, scattering-media active imaging, or directly enabling datasets and simulators. Avoid discrete-return-only point-cloud works unless they model continuous waveform/beam physics or directly pair with raw dToF histograms.
+2. **Complete Author Lists**: List all authors in full (avoid `et al.` unless a paper has more than 20 authors).
+3. **Chronological Ordering**: Sort entries reverse-chronologically within each section. Within the same year, place peer-reviewed journal/conference publications ahead of `arXiv` preprints. Please update `arXiv` venue tags once a paper is accepted to a peer-reviewed venue.
+4. **Verified Canonical Links**: Prefer canonical links (`[[Paper]]` via DOI or CVF/OpenReview, `[[arXiv]]`, official `[[Code]]`, `[[Dataset]]`, `[[Project]]`) and verify that every URL resolves cleanly before opening a PR.
+5. **Concise Descriptions & Cross-References**: Keep each summary to one clear, factual sentence. Place each paper in its most relevant section and add a brief cross-reference rather than duplicating entries.
